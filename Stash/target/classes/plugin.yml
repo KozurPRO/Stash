@@ -1,0 +1,8 @@
+name: AspixStash
+version: '1.0-SNAPSHOT'
+main: ru.kozur.aspixstash.AspixStash
+api-version: '1.16'
+depend: [DecentHolograms]
+commands:
+  aspixstashes:
+    aliases: [ astashes ]
